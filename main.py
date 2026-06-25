@@ -19,7 +19,7 @@ from database import (
 
 from parser import find_concerts
 
-TOKEN = "8976201511:AAGSMfwuXQVR34283XWW3bgLmCvJ6SbnVwg"
+TOKEN = "8976201511:AAHUmd2v7wO3oxfozhpVib3ESETFvjAgbds"
 CHAT_ID = 1156781893
 
 
