@@ -19,8 +19,8 @@ from database import (
 
 from parser import find_concerts
 
-TOKEN = "8976201511:AAHUmd2v7wO3oxfozhpVib3ESETFvjAgbds"
-CHAT_ID = 1156781893
+TOKEN = "token"
+CHAT_ID = id
 
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
